@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>HTML Seekho - Ekdum Aasan Bhasha Mein</title>
+<style>
+@page {
+  size: A4;
+  margin: 20mm 16mm 18mm 16mm;
+  @bottom-center { content: "Page " counter(page) " | HTML Seekho - Aasan Hinglish Mein"; font-size: 9pt; color: #888; }
+}
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11.5pt; line-height: 1.7; color: #222; }
+h1.chapter { font-size: 22pt; color: #b7410e; border-bottom: 3px solid #b7410e; padding-bottom: 6px; page-break-before: always; }
+h1.cover { text-align: center; font-size: 34pt; color: #b7410e; margin-top: 120px; border: none; page-break-before: avoid; }
+h2 { font-size: 15pt; color: #1a5276; margin-top: 22px; }
+h3 { font-size: 12.5pt; color: #145a32; }
+pre { background: #f4f4f4; border-left: 4px solid #b7410e; padding: 10px 14px; font-family: "DejaVu Sans Mono", monospace; font-size: 10pt; white-space: pre-wrap; border-radius: 4px; }
+code { background: #f4f4f4; padding: 1px 5px; border-radius: 3px; font-family: "DejaVu Sans Mono", monospace; font-size: 10pt; color: #c0392b; }
+.tip { background: #eafaf1; border-left: 4px solid #27ae60; padding: 8px 14px; margin: 12px 0; border-radius: 4px; }
+.warn { background: #fdf2e9; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 12px 0; border-radius: 4px; }
+.tablebox table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+.tablebox th { background: #1a5276; color: white; padding: 7px; text-align: left; }
+.tablebox td { border: 1px solid #ccc; padding: 6px 8px; }
+.toc { font-size: 12.5pt; }
+.toc li { margin: 6px 0; }
+.q { background: #fef9e7; border: 1px dashed #d4ac0d; padding: 8px 14px; margin: 10px 0; border-radius: 4px; }
+.result { background: #ebf5fb; border: 1px solid #aed6f1; padding: 8px 14px; margin: 8px 0; border-radius: 4px; }
+.center { text-align: center; }
+.small { font-size: 10pt; color: #666; }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<div style="text-align:center; margin-top:100px;">
+  <div style="font-size:60pt;">📘</div>
+  <h1 class="cover" style="margin-top:10px;">HTML SeekHo!<br><span style="font-size:20pt; color:#1a5276;">Ekdum Aasan Hinglish Bhasha Mein</span></h1>
+  <p style="font-size:14pt; margin-top:30px;">Zero se Hero tak — HTML sikhne ki sabse aasan kitaab</p>
+  <p style="font-size:13pt; color:#555;">Bilkul naye logon ke liye likhi gayi hai.<br>Koi prior knowledge ki zaroorat NAHI.</p>
+  <p style="margin-top:80px; font-size:12pt;">Har chapter mein:<br>✅ Aasan explanation &nbsp; ✅ Real examples &nbsp; ✅ Practice questions</p>
+  <p class="small" style="margin-top:60px;">Edition 2026 | Free Learning Ebook</p>
+</div>
+
+<!-- ============ TOC ============ -->
+<h1 class="chapter">Vishay-Suchi (Contents)</h1>
+<div class="toc">
+<ol>
+<li>HTML kya hai? (Introduction)</li>
+<li>Pehla Page Banana — Setup aur Pehli File</li>
+<li>Tags ka Basic Structure — HTML ki A-B-C-D</li>
+<li>Headings aur Paragraphs — Text likhna</li>
+<li>Text Formatting — Bold, Italic, Style dena</li>
+<li>Lists — Cricket team se shopping list tak (Ordered &amp; Unordered)</li>
+<li>Links (Hyperlinks) — Ek page se dusre page par jana</li>
+<li>Images — Photos lagana seekhein</li>
+<li>Tables — Data ko rows-columns mein dikhana</li>
+<li>Forms — User se data lena (Name, Email etc.)</li>
+<li>Semantic HTML — Page ko samajhdar banana</li>
+<li>Div, Span aur Attributes — Container ka khel</li>
+<li>Miscellaneous Tags — Audio, Video, Emoji aur maze</li>
+<li>Mini Project — Apni pehli complete website!</li>
+<li>Practice Questions + Answers</li>
+<li>Aage Kya Seekhein? (Roadmap)</li>
+</ol>
+</div>
+<p class="tip"><b>Kaise padhein ye kitaab?</b> — Har chapter ko padho, example ko khud computer par type karke chalao, phir end ke practice questions solve karo. Sirf padhne se nahi, type karne se seekh aayegi! 💪</p>
+
+<!-- ============ CH 1 ============ -->
+<h1 class="chapter">Chapter 1: HTML Kya Hai?</h1>
+
+<h2>1.1 Simple shabdon mein</h2>
+<p>Sochiye aap roz internet par websites kholte ho — Google, YouTube, Wikipedia. Ye websites dikhti kaise hain? Text kaise aata hai, photos kaise lagti hain, buttons kaise kaam karte hain? Iska jawab hai — <b>HTML</b>.</p>
+<p><b>HTML</b> ka full form hai — <b>H</b>yper<b>T</b>ext <b>M</b>arkup <b>L</b>anguage.</p>
+<p>Thoda darawna lagta hai? Koi baat nahi, todke samajhte hain:</p>
+<ul>
+<li><b>Hyper Text</b> = aisa text jisme links hote hain, ek click mein dusri jagah pahunch jao.</li>
+<li><b>Markup</b> = text ko "nishan lagake" batana ki ye heading hai, ye paragraph hai, ye photo hai.</li>
+<li><b>Language</b> = ek bhasha — lekin ye Python/Java jaisi programming language NAHI hai. Ye to bas browser ko <b>nirdesh (instruction) dene wali bhasha</b> hai.</li>
+</ul>
+
+<h2>1.2 Ek Ghar ka Example 🏠</h2>
+<p>HTML ko ghar banane se compare karo:</p>
+<div class="tablebox">
+<table>
+<tr><th>Ghar mein</th><th>Website mein</th></tr>
+<tr><td>Eent, cement, lakdi</td><td>HTML — structure/bone banata hai</td></tr>
+<tr><td>Paint, decoration, rang</td><td>CSS — design/sundarta deta hai</td></tr>
+<tr><td>Light switch, fan, lock ka system</td><td>JavaScript — kaam/karzwai (actions) karta hai</td></tr>
+</table>
+</div>
+<p>Matlab HTML akela website ko sundar nahi banata, lekin <b>HTML ke bina website hai hi nahi</b>. Ye haddi (bones) hai.</p>
+
+<h2>1.3 HTML kahan chalta hai?</h2>
+<p>HTML files ko chalane ke liye sirf do cheezon ki zaroorat hai:</p>
+<ol>
+<li><b>Ek text editor</b> — jisme hum code likhenge (Notepad, VS Code — free hai)</li>
+<li><b>Ek browser</b> — Chrome, Firefox, Edge (pehle se installed hoga)</li>
+</ol>
+<p>Bas! Na koi costly software, na koi installation mar-dhaad. Notepad kholo, HTML likho, file save karo, aur double-click karke browser mein dekho. Website ready! 🎉</p>
+
+<div class="tip"><b>Duniya ki har website</b> HTML par based hai. Facebook ho ya Flipkart — sabke andar HTML hi hai, bas upar CSS-JS ka makeup hai.</div>
+
+<h2>Chapter 1 ke Practice Questions</h2>
+<div class="q">Q1. HTML ka full form kya hai?<br>Q2. HTML programming language hai ya nahi? Kyon?<br>Q3. Website ki "haddi" kaun banata hai — HTML, CSS ya JavaScript?</div>
+
+<!-- ============ CH 2 ============ -->
+<h1 class="chapter">Chapter 2: Pehla Page Banana — Setup</h1>
+
+<h2>2.1 Saman taiyar karo</h2>
+<ol>
+<li>Computer mein ek naya folder banao, naam do: <code>html-practice</code></li>
+<li><b>Notepad</b> kholo (Windows) ya <b>TextEdit</b> (Mac). Behtar option: <a>VS Code</a> download kar lo — free hai, professional log isi mein likhte hain.</li>
+</ol>
+
+<h2>2.2 Pehla code likho</h2>
+<p>Notepad mein ye code <b>bilkul same</b> type karo (copy-paste mat karo — type karne se yaad rahega):</p>
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Mera Pehla Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Namaste Duniya!&lt;/h1&gt;
+    &lt;p&gt;Ye meri pehli website hai. Main HTML seekh raha hoon!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+
+<h2>2.3 Save kaise karein (Sabse Important!)</h2>
+<ol>
+<li>Notepad mein <b>File → Save As</b> dabao</li>
+<li>File ka naam likho: <code>pehlapage.html</code> — dhyan rakho end mein <b>.html</b> zaroor ho</li>
+<li>"Save as type" mein <b>All Files</b> select karo (warna .txt ban jayega!)</li>
+<li>Encoding mein <b>UTF-8</b> select karo</li>
+<li>Save dabao</li>
+</ol>
+
+<h2>2.4 Chalao kaise?</h2>
+<p>Jo file save ki hai, us par <b>double-click</b> karo. Browser khulega aur aapki website dikhai degi! 🎊</p>
+<div class="result">
+Namaste Duniya! (bade fonts mein)<br>
+Ye meri pehli website hai. Main HTML seekh raha hoon!
+</div>
+<p>Mubarak ho! Aapne apni pehli webpage bana li hai. Ab browser mein <b>Right-click → View Page Source</b> karke dekho — aapka likha hua code hi dikhai dega. Matlab browser ne aapke code ko "translate" karke dikhaya.</p>
+
+<h2>2.5 Refresh ka jaadu</h2>
+<p>Code mein kuch badlo (jaise "Namaste Duniya" ki jagah "Hello India" likho), file dobara save karo, aur browser mein <b>F5</b> dabao (refresh). Badlav turant dikhai dega. Isi tarah developers kaam karte hain — likho, save karo, refresh karo, dekho!</p>
+
+<div class="warn"><b>Common Galtiyan:</b> ① File .txt mein save ho gayi (.html honi chahiye) ② Tag ka naam galat spelling (htmL nahi, sahi hai html) ③ Closing tag bhool gaye (&lt;/body&gt; nahi likha).</div>
+
+<h2>Chapter 2 ke Practice Questions</h2>
+<div class="q">Q1. File ko kis extension se save karna zaroori hai?<br>Q2. "View Page Source" karne se kya hota hai?<br>Q3. Apna naam &lt;h1&gt; mein daalke ek page banao aur browser mein dikhao.</div>
+
+<!-- ============ CH 3 ============ -->
+<h1 class="chapter">Chapter 3: Tags ka Basic Structure</h1>
+
+<h2>3.1 Tag hota kya hai?</h2>
+<p>HTML sab kuch <b>tags</b> se karta hai. Tag ek nirdesh hai browser ko: "ye heading hai", "ye paragraph hai", "ye image hai".</p>
+<p>Tag hamesha <b>angle brackets</b> &lt; &gt; ke andar hota hai:</p>
+<pre>&lt;tagname&gt; yahan content hota hai &lt;/tagname&gt;</pre>
+<p>Iske 3 hisse hain:</p>
+<ol>
+<li><b>Opening tag</b>: <code>&lt;p&gt;</code> — yahan shuru hota hai</li>
+<li><b>Content</b>: jo bhi aap dikhana chahte ho</li>
+<li><b>Closing tag</b>: <code>&lt;/p&gt;</code> — slash / ka matlab "yahan khatam"</li>
+</ol>
+
+<h2>3.2 Ek aur analogy 🍔</h2>
+<p>Tag ko sandwich ki tarah socho: Do bread slices (opening + closing tag) ke beech mein filling (content). Bread ke bina filling ka koi matlab nahi, closing ke bina browser confuse ho jata hai.</p>
+
+<h2>3.3 Page ka DNA — 4 main tags</h2>
+<p>Har HTML page mein ye structure hota hai:</p>
+<pre>&lt;!DOCTYPE html&gt;   ← browser ko batata hai "ye HTML5 file hai"
+&lt;html&gt;            ← poora page yahan se shuru, yahan khatam
+  &lt;head&gt;          ← page ki "settings" (jo dikhti nahi, par info deti hai)
+    &lt;title&gt;...&lt;/title&gt;  ← browser tab mein jo naam dikhta hai
+  &lt;/head&gt;
+  &lt;body&gt;          ← jo kuch bhi screen par DIKHTA hai, wo body mein hai
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+<div class="tip"><b>Yaad rakho:</b> &lt;head&gt; = dimaag (information), &lt;body&gt; = sharir (jo dikhta hai). Aap ab tak jo bhi page banayenge, uska saara visible content &lt;body&gt; ke andar hi jayega.</div>
+
+<h2>3.4 Nested tags — keandar mein kehandar</h2>
+<p>Tags ek dusre ke andar bhi rahe sakte hain. Jo tag pehle khula, use BAAD mein band karo (ulta order):</p>
+<pre>&lt;body&gt;
+  &lt;h1&gt;Main Heading&lt;/h1&gt;
+  &lt;p&gt;Ye paragraph &lt;b&gt;bold text&lt;/b&gt; ke saath hai&lt;/p&gt;
+&lt;/body&gt;</pre>
+<p>⚠️ Galat: <code>&lt;b&gt;text&lt;/p&gt;&lt;/b&gt;</code> — cross-band mat karo! Sahi: jo pehle khula wo baad mein band hoga (jaise socks pehle, shoes baad mein — utaarne ka ulta order).</p>
+
+<h2>3.5 Attributes — tags ke extra settings</h2>
+<p>Kuch tags ke saath <b>attributes</b> aate hain — ye extra jaankari/settings hote hain, opening tag ke andar likhe jaate hain:</p>
+<pre>&lt;a href="https://google.com"&gt;Google par jao&lt;/a&gt;</pre>
+<p>Yahan <code>href</code> attribute hai jo batata hai link kahan jana hai. Format: <code>naam="value"</code> (value hamesha quotes mein).</p>
+
+<h2>Chapter 3 ke Practice Questions</h2>
+<div class="q">Q1. Closing tag mein kaunsa character zaroori hai?<br>Q2. &lt;head&gt; aur &lt;body&gt; mein kya farak hai?<br>Q3. Attribute kis format mein likhte hain? Example ke sa batao.</div>
+
+<!-- ============ CH 4 ============ -->
+<h1 class="chapter">Chapter 4: Headings aur Paragraphs</h1>
+
+<h2>4.1 Headings — Title/Sursikhi</h2>
+<p>HTML mein <b>6 levels</b> ki headings hoti hain: <code>&lt;h1&gt;</code> sabse badi, <code>&lt;h6&gt;</code> sabse chhoti.</p>
+<pre>&lt;h1&gt;Ye sabse badi heading hai&lt;/h1&gt;
+&lt;h2&gt;Ye thodi chhoti hai&lt;/h2&gt;
+&lt;h3&gt;Isse bhi chhoti&lt;/h3&gt;
+&lt;h4&gt;Chhoti&lt;/h4&gt;
+&lt;h5&gt;Aur chhoti&lt;/h5&gt;
+&lt;h6&gt;Sabse chhoti heading&lt;/h6&gt;</pre>
+<div class="result">
+<span style="font-size:20pt; font-weight:bold;">Ye sabse badi heading hai</span><br>
+<span style="font-size:16pt; font-weight:bold;">Ye thodi chhoti hai</span><br>
+<span style="font-size:13pt; font-weight:bold;">Isse bhi chhoti</span>
+</div>
+<div class="warn"><b>Rule:</b> Ek page mein <b>sirf ek &lt;h1&gt;</b> rakho (page ka main title). Phir h2 se sections banao, h3 unke subsections. Ye website ke liye achhi aadat hai (Google bhi isko padhta hai!).</div>
+
+<h2>4.2 Paragraph — Normal text</h2>
+<p>Normal likhai ke liye <code>&lt;p&gt;</code> (paragraph) tag use hota hai:</p>
+<pre>&lt;p&gt;Meri maa ka naam Sita hai.&lt;/p&gt;
+&lt;p&gt;Mujhe cricket khelna pasand hai.&lt;/p&gt;</pre>
+<p>Har &lt;p&gt; ke baad browser apne aap thodi jagah (space) chhod deta hai. Naya paragraph shuru karna ho to naya &lt;p&gt; tag lagao.</p>
+
+<h2>4.3 Line break — nayi line par jana</h2>
+<p>Paragraph ke andar hi nayi line par jana ho to <code>&lt;br&gt;</code> lagao. Dhyan do — ye <b>self-closing</b> tag hai, iska closing tag nahi hota:</p>
+<pre>&lt;p&gt;Pehli line&lt;br&gt;Doosri line&lt;br&gt;Teesri line&lt;/p&gt;</pre>
+<div class="result">Pehli line<br>Doosri line<br>Teesri line</div>
+<p>Isi tarah ke aur self-closing tags hain: <code>&lt;hr&gt;</code> (horizontal line/rekha draw karta hai), <code>&lt;img&gt;</code> (photo).</p>
+
+<h2>4.4 Comment likhna</h2>
+<p>Apne aap ko yaad dilane ke liye comment likho — browser ise NAHI dikhata:</p>
+<pre>&lt;!-- Ye comment hai, page par nahi dikhega --&gt;</pre>
+
+<h2>4.5 Space ka niyam</h2>
+<p>Interesting baat: HTML mein aap 10 space bhi chhodo ya 10 lines jump karo, browser sabko 1 space bana deta hai. Agar sach mein formatting chahiye to tags use karo (&lt;br&gt;, &lt;p&gt;), spaces nahi.</p>
+
+<h2>Chapter 4 ke Practice Questions</h2>
+<div class="q">Q1. Sabse chhoti heading kaunsi hai — h1 ya h6?<br>Q2. &lt;br&gt; aur &lt;p&gt; mein kya farak hai?<br>Q3. Ek page banao: h1 mein apna naam, 2 paragraphs mein apne baare mein likho, &lt;hr&gt; se alag karo.</div>
+
+<!-- ============ CH 5 ============ -->
+<h1 class="chapter">Chapter 5: Text Formatting</h1>
+
+<h2>5.1 Muanje tags — text ko style dena</h2>
+<p>Text ko thoda alag dikhana ho to ye tags use karo:</p>
+<div class="tablebox">
+<table>
+<tr><th>Tag</th><th>Kya karta hai</th><th>Example code</th></tr>
+<tr><td><code>&lt;b&gt;</code></td><td>Bold (motakhar)</td><td>&lt;b&gt;sasti&lt;/b&gt; → <b>sasti</b></td></tr>
+<tr><td><code>&lt;i&gt;</code></td><td>Italic (tirchha)</td><td>&lt;i&gt;socha&lt;/i&gt; → <i>socha</i></td></tr>
+<tr><td><code>&lt;strong&gt;</code></td><td>Bold + importance</td><td>&lt;strong&gt;ZAROORI&lt;/strong&gt;</td></tr>
+<tr><td><code>&lt;em&gt;</code></td><td>Italic + emphasis</td><td>&lt;em&gt;actually&lt;/em&gt;</td></tr>
+<tr><td><code>&lt;u&gt;</code></td><td>Underline</td><td>&lt;u&gt;highlight&lt;/u&gt;</td></tr>
+<tr><td><code>&lt;mark&gt;</code></td><td>Yellow highlight</td><td>&lt;mark&gt;important&lt;/mark&gt;</td></tr>
+<tr><td><code>&lt;small&gt;</code></td><td>Chhota text</td><td>&lt;small&gt;disclaimer&lt;/small&gt;</td></tr>
+<tr><td><code>&lt;del&gt;</code></td><td>Kat-rekha (delete)</td><td>&lt;del&gt;₹500&lt;/del&gt;</td></tr>
+<tr><td><code>&lt;sup&gt;</code></td><td>Superscript (upar)</td><td>x&lt;sup&gt;2&lt;/sup&gt; → x²</td></tr>
+<tr><td><code>&lt;sub&gt;</code></td><td>Subscript (neeche)</td><td>H&lt;sub&gt;2&lt;/sub&gt;O → H₂O</td></tr>
+</table>
+</div>
+
+<h2>5.2 Full example</h2>
+<pre>&lt;h1&gt;Mera Note&lt;/h1&gt;
+&lt;p&gt;Ye &lt;b&gt;bold&lt;/b&gt; aur ye &lt;i&gt;italic&lt;/i&gt; hai.
+&lt;mark&gt;Ye part highlight&lt;/mark&gt; karo.
+Price: &lt;del&gt;₹1000&lt;/del&gt; &lt;strong&gt;₹499 only!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Chemistry: H&lt;sub&gt;2&lt;/sub>O, Maths: a&lt;sup&gt;2&lt;/sup&gt; + b&lt;sup&gt;2&lt;/sup&gt;&lt;/p&gt;</pre>
+
+<h2>5.3 &lt;b&gt; vs &lt;strong&gt; — Farak kya hai?</h2>
+<p>Dikhte dono same hain (bold), lekin matlab alag: <code>&lt;b&gt;</code> sirf dikhawe ke liye bold, <code>&lt;strong&gt;</code> browser/screen-reader ko batata hai ki ye text <b>zaroori</b> hai. Achhi aadat: importance ke liye strong/em use karo.</p>
+
+<h2>5.4 Code dikhana</h2>
+<p>Agar aap kisi ko programming sikhane wali website bana rahe ho, to code <code>&lt;code&gt;</code> tag mein likho — wo monospace font mein dikhta hai:</p>
+<pre>&lt;p&gt;Python mein print karne ke liye &lt;code&gt;print("Hi")&lt;/code&gt; likhte hain.&lt;/p&gt;</pre>
+
+<h2>Chapter 5 ke Practice Questions</h2>
+<div class="q">Q1. CO₂ ko HTML mein kaise likhenge?<br>Q2. mark tag ka kya kaam hai?<br>Q3. Ek "sale notice" banao jisme purani price cut ho (del) aur nayi price bold+highlight ho.</div>
+
+<!-- ============ CH 6 ============ -->
+<h1 class="chapter">Chapter 6: Lists — Ordered &amp; Unordered</h1>
+
+<h2>6.1 Unordered List (&lt;ul&gt;) — bullet points</h2>
+<p>Jab order matter NAHI karta — jaise shopping list, ingredients. Har item <code>&lt;li&gt;</code> (list item) mein:</p>
+<pre>&lt;h2&gt;Mera Favourite Khana&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Biryani&lt;/li&gt;
+  &lt;li&gt;Butter Chicken&lt;/li&gt;
+  &lt;li&gt;Gulab Jamun&lt;/li&gt;
+&lt;/ul&gt;</pre>
+<div class="result">• Biryani<br>• Butter Chicken<br>• Gulab Jamun</div>
+
+<h2>6.2 Ordered List (&lt;ol&gt;) — numbering</h2>
+<p>Jab sequence matter karta hai — jaise recipe steps, rank:</p>
+<pre>&lt;h2&gt;Chai Banane ka Tarika&lt;/h2&gt;
+&lt;ol&gt;
+  &lt;li&gt;Paani ubaalo&lt;/li&gt;
+  &lt;li&gt;Chai patti daalo&lt;/li&gt;
+  &lt;li&gt;Doodh aur cheeni daalo&lt;/li&gt;
+  &lt;li&gt;Chhan ke piyo ☕&lt;/li&gt;
+&lt;/ol&gt;</pre>
+<div class="result">1. Paani ubaalo<br>2. Chai patti daalo<br>3. Doodh aur cheeni daalo<br>4. Chhan ke piyo ☕</div>
+
+<h2>6.3 Nested Lists — list ke andar list</h2>
+<pre>&lt;ul&gt;
+  &lt;li&gt;Fruits
+    &lt;ul&gt;
+      &lt;li&gt;Aam&lt;/li&gt;
+      &lt;li&gt;Kela&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Sabziyan&lt;/li&gt;
+&lt;/ul&gt;</pre>
+<div class="tip"><b>Yaad rakhne ka trick:</b> ul = Unordered (unordered = bina order ke), ol = Ordered (order = 1,2,3). Dono mein items sirf &lt;li&gt; mein jaate hain!</div>
+
+<h2>6.4 Description List (&lt;dl&gt;)</h2>
+<p>Term aur uska matlab dikhane ke liye (jaise dictionary):</p>
+<pre>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Website ki structure banane wali bhasha&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Website ko sundar banane wali bhasha&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+<p><code>&lt;dt&gt;</code> = term (description Term), <code>&lt;dd&gt;</code> = uska detail (description Detail).</p>
+
+<h2>Chapter 6 ke Practice Questions</h2>
+<div class="q">Q1. Recipe ke steps ke liye kaunsi list use karoge — ul ya ol? Kyon?<br>Q2. &lt;li&gt; kis ke andar aata hai?<br>Q3. Apni top-5 movies ki numbered list aur 5 hobbies ki bullet list banao.</div>
+
+<!-- ============ CH 7 ============ -->
+<h1 class="chapter">Chapter 7: Links (Hyperlinks)</h1>
+
+<h2>7.1 Link ka basic</h2>
+<p>Internet ko "web" kehne ka reason hi links hain — ek page se dusre page jakar zaal (web) banta hai. Link ke liye <code>&lt;a&gt;</code> (anchor) tag + <code>href</code> attribute:</p>
+<pre>&lt;a href="https://www.google.com"&gt;Google kholo&lt;/a&gt;</pre>
+<p>Page par "Google kholo" dikhai dega (neela, underline wala). Click karte hi Google khul jayega.</p>
+
+<h2>7.2 Internal vs External Links</h2>
+<div class="tablebox">
+<table>
+<tr><th>Type</th><th>Kya hai</th><th>Example</th></tr>
+<tr><td>External</td><td>Dusri website par jao</td><td><code>href="https://youtube.com"</code></td></tr>
+<tr><td>Internal</td><td>Apni hi site ke dusre page par jao</td><td><code>href="about.html"</code></td></tr>
+<tr><td>Same page jump</td><td>Ek hi page ke khis hisse par jao</td><td><code>href="#section2"</code></td></tr>
+</table>
+</div>
+
+<h2>7.3 Naye tab mein kholna — target</h2>
+<pre>&lt;a href="https://google.com" target="_blank"&gt;Naye tab mein khulega&lt;/a&gt;</pre>
+<p><code>target="_blank"</code> ka matlab: link current tab mein replace hone ke bajaye naye tab mein khulega.</p>
+
+<h2>7.4 Same page ke andar jump (Bookmarks)</h2>
+<p>Long page mein upar se neeche jump karne ke liye — kisi tag ko <code>id</code> do, phir us id par link lagao:</p>
+<pre>&lt;a href="#niche"&gt;Neeche wale section mein jao&lt;/a&gt;
+... (bahut saara content) ...
+&lt;h2 id="niche"&gt;Yeh raha niche wala section!&lt;/h2&gt;</pre>
+
+<h2>7.5 Email aur Phone links</h2>
+<pre>&lt;a href="mailto:rahu@example.com"&gt;Email karo&lt;/a&gt;
+&lt;a href="tel:+919876543210"&gt;Call karo&lt;/a&gt;</pre>
+<p>Mobile par click karte hi email app / dialer khul jayega. Handy hai na!</p>
+
+<div class="warn"><b>Galti mat karo:</b> <code>href</code> bhool jane par link clickable nahi rahega. Aur URL hamesha <code>https://</code> se shuru karo, warna wo relative file samjha jayega.</div>
+
+<h2>Chapter 7 ke Practice Questions</h2>
+<div class="q">Q1. &lt;a&gt; ka full form kya hai?<br>Q2. Link naye tab mein kaise kholein?<br>Q3. Ek page banao jisme 3 external links hon, ek naye tab wala, aur ek "top par jao" bookmark link.</div>
+
+<!-- ============ CH 8 ============ -->
+<h1 class="chapter">Chapter 8: Images</h1>
+
+<h2>8.1 Photo lagana</h2>
+<p>Image ke liye <code>&lt;img&gt;</code> tag — ye self-closing hai (koi closing tag nahi):</p>
+<pre>&lt;img src="photo.jpg" alt="Meri photo"&gt;</pre>
+<ul>
+<li><b>src</b> (source) = photo kahan hai — file ka naam ya internet ka URL</li>
+<li><b>alt</b> (alternative) = agar photo load na ho to kya text dikhe. Ye visually-charged logon ke liye screen-reader bhi padhta hai. HAMESHA likho!</li>
+</ul>
+
+<h2>8.2 Size dena — width aur height</h2>
+<pre>&lt;img src="banner.jpg" alt="Banner" width="400"&gt;</pre>
+<p>width/height pixels mein hote hain. Ek do do, dusra automatically adjust ho jata hai (ratio bani rehti hai).</p>
+
+<h2>8.3 Internet se image</h2>
+<pre>&lt;img src="https://example.com/image.png" alt="Online image"&gt;</pre>
+<p>Direct URL bhi de sakte ho. Lekin dhyan rahe — internet band ho to photo nahi dikhegi. Apni photos folder mein rakho.</p>
+
+<h2>8.4 Image ko link banana</h2>
+<p>Photo par click karke kahin bhejna ho to img ko a ke andar daalo:</p>
+<pre>&lt;a href="https://youtube.com"&gt;
+  &lt;img src="logo.png" alt="YouTube logo" width="100"&gt;
+&lt;/a&gt;</pre>
+
+<div class="tip"><b>Folders ka rule:</b> Agar HTML file aur photo EK HI folder mein hain to bas <code>src="photo.jpg"</code>. Photo subfolder mein hai to <code>src="images/photo.jpg"</code> (slash / se indicate karo).</div>
+
+<h2>Chapter 8 ke Practice Questions</h2>
+<div class="q">Q1. alt attribute kyun zaroori hai (2 reasons)?<br>Q2. images folder wali photo ka src kaise likhenge?<br>Q3. Apne favourite festival ki photo laga ke ek chhota sa page banao.</div>
+
+<!-- ============ CH 9 ============ -->
+<h1 class="chapter">Chapter 9: Tables</h1>
+
+<h2>9.1 Table kab use karein?</h2>
+<p>Jab data rows aur columns mein organize karna ho — jaise marksheet, time-table, price-list. Cricket scorecard socho: rows = players, columns = runs/wickets.</p>
+
+<h2>9.2 Basic structure</h2>
+<pre>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Naam&lt;/th&gt;
+    &lt;th&gt;Class&lt;/th&gt;
+    &lt;th&gt;Marks&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Ravi&lt;/td&gt;
+    &lt;td&gt;10th&lt;/td&gt;
+    &lt;td&gt;85&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Anjali&lt;/td&gt;
+    &lt;td&gt;10th&lt;/td&gt;
+    &lt;td&gt;92&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</pre>
+<div class="tablebox">
+<table border="1">
+<tr><th>Naam</th><th>Class</th><th>Marks</th></tr>
+<tr><td>Ravi</td><td>10th</td><td>85</td></tr>
+<tr><td>Anjali</td><td>10th</td><td>92</td></tr>
+</table>
+</div>
+<div class="tablebox">
+<p><b>Shortcuts yaad karo:</b></p>
+<ul>
+<li><code>&lt;table&gt;</code> = pura table (container)</li>
+<li><code>&lt;tr&gt;</code> = Table Row (ek line)</li>
+<li><code>&lt;th&gt;</code> = Table Header cell (bold, center — heading waala box)</li>
+<li><code>&lt;td&gt;</code> = Table Data cell (normal box)</li>
+</ul>
+</div>
+
+<h2>9.3 colspan aur rowspan — boxes merge karna</h2>
+<p><b>colspan</b> = horizontally kitne cells ek saath (columns span karo):</p>
+<pre>&lt;tr&gt;&lt;td colspan="2"&gt;Ye do columns par faila hua hai&lt;/td&gt;&lt;/tr&gt;</pre>
+<p><b>rowspan</b> = vertically kitne rows ek saath:</p>
+<pre>&lt;tr&gt;&lt;td rowspan="2"&gt;Do rows mein faila hua&lt;/td&gt;&lt;td&gt;A&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;</pre>
+
+<h2>9.4 thead aur tbody</h2>
+<p>Bade tables mein headings ko <code>&lt;thead&gt;</code> aur data ko <code>&lt;tbody&gt;</code> mein daalna achhi aadat hai:</p>
+<pre>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Product&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Phone&lt;/td&gt;&lt;td&gt;₹15000&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</pre>
+
+<div class="warn"><b>Sirf layout ke liye tables use MAT karo!</b> Pehle zamane mein poora page table se banate the — ab wo galat tarika hai. Layout ke liye div/CSS use hota hai. Table ka kaam hai SIRF data dikhana.</div>
+
+<h2>Chapter 9 ke Practice Questions</h2>
+<div class="q">Q1. th aur td mein kya farak hai?<br>Q2. colspan="3" ka matlab?<br>Q3. Apni school/college ki time-table banao (Mon-Fri columns, Periods rows).</div>
+
+<!-- ============ CH 10 ============ -->
+<h1 class="chapter">Chapter 10: Forms — User Se Data Lena</h1>
+
+<h2>10.1 Form kya hai?</h2>
+<p>Login page, registration, search box, feedback — sab forms hain. Form ka kaam: user se input lena. Structure:</p>
+<pre>&lt;form&gt;
+  &lt;label&gt;Naam: &lt;input type="text"&gt;&lt;/label&gt;
+  &lt;br&gt;&lt;br&gt;
+  &lt;button&gt;Bhejo&lt;/button&gt;
+&lt;/form&gt;</pre>
+<p>Sab kuch <code>&lt;form&gt;</code> tag ke andar. Input fields <code>&lt;input&gt;</code> se banti hain, button <code>&lt;button&gt;</code> se.</p>
+
+<h2>10.2 Input ke types (sabse mazedaar part!)</h2>
+<div class="tablebox">
+<table>
+<tr><th>Type</th><th>Kya field banti hai</th></tr>
+<tr><td><code>type="text"</code></td><td>Normal ek-line text (naam etc.)</td></tr>
+<tr><td><code>type="password"</code></td><td>Password — dots mein dikhta hai ••••</td></tr>
+<tr><td><code>type="email"</code></td><td>Email — check karta hai @ sahi hai ya nahi</td></tr>
+<tr><td><code>type="number"</code></td><td>Sirf numbers</td></tr>
+<tr><td><code>type="date"</code></td><td>Date picker calendar</td></tr>
+<tr><td><code>type="radio"</code></td><td>Ek option chuno (male/female type)</td></tr>
+<tr><td><code>type="checkbox"</code></td><td>Tick karo ✓ (multiple options)</td></tr>
+<tr><td><code>type="file"</code></td><td>File upload</td></tr>
+<tr><td><code>type="range"</code></td><td>Slider (volume jaisa)</td></tr>
+<tr><td><code>type="color"</code></td><td>Color picker 🎨</td></td></tr>
+</table>
+</div>
+
+<h2>10.3 Label — field ka naam</h2>
+<p>Har input ke saath <code>&lt;label&gt;</code> lagao. Achhi aadat: label ka <code>for</code> aur input ka <code>id</code> same rakho:</p>
+<pre>&lt;label for="umra"&gt;Umar:&lt;/label&gt;
+&lt;input type="number" id="umra"&gt;</pre>
+<p>Ab label par click karne se input field select ho jayegi.</p>
+
+<h2>10.4 Radio vs Checkbox</h2>
+<pre>&lt;!-- Radio: ek hi chuno (same name group banata hai) --&gt;
+&lt;input type="radio" name="gender" id="m"&gt;&lt;label for="m"&gt;Male&lt;/label&gt;
+&lt;input type="radio" name="gender" id="f"&gt;&lt;label for="f"&gt;Female&lt;/label&gt;
+
+&lt;!-- Checkbox: jitne chaho utne tick karo --&gt;
+&lt;input type="checkbox" id="cr"&gt;&lt;label for="cr"&gt;Cricket&lt;/label&gt;
+&lt;input type="checkbox" id="mu"&gt;&lt;label for="mu"&gt;Music&lt;/label&gt;</pre>
+<div class="tip"><b>Rule:</b> Radio buttons ka <code>name SAME</code> hona chahiye tabhi wo group banakar ek hi select karenge.</div>
+
+<h2>10.5 Dropdown — select tag</h2>
+<pre>&lt;label&gt;Sheher chuno:&lt;/label&gt;
+&lt;select&gt;
+  &lt;option&gt;Delhi&lt;/option&gt;
+  &lt;option&gt;Mumbai&lt;/option&gt;
+  &lt;option&gt;Jaipur&lt;/option&gt;
+&lt;/select&gt;</pre>
+
+<h2>10.6 Bada text — textarea</h2>
+<pre>&lt;textarea rows="4" cols="30" placeholder="Apna message likho..."&gt;&lt;/textarea&gt;</pre>
+<p><code>placeholder</code> = halka grey hint jo field khaali hone par dikhta hai.</p>
+
+<h2>10.7 Complete Registration Form Example</h2>
+<pre>&lt;h1&gt;Registration Form&lt;/h1&gt;
+&lt;form&gt;
+  &lt;p&gt;&lt;label&gt;Naam: &lt;input type="text" required&gt;&lt;/label&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;label&gt;Email: &lt;input type="email" required&gt;&lt;/label&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;label&gt;Password: &lt;input type="password" minlength="6"&gt;&lt;/label&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;label&gt;Date of Birth: &lt;input type="date"&gt;&lt;/label&gt;&lt;/p&gt;
+  &lt;p&gt;Gender:
+    &lt;input type="radio" name="g" id="gm"&gt;&lt;label for="gm"&gt;Male&lt;/label&gt;
+    &lt;input type="radio" name="g" id="gf"&gt;&lt;label for="gf"&gt;Female&lt;/label&gt;
+  &lt;/p&gt;
+  &lt;p&gt;&lt;label&gt;&lt;input type="checkbox" required&gt; Main terms maanta hoon&lt;/label&gt;&lt;/p&gt;
+  &lt;button type="submit"&gt;Register Karein ✅&lt;/button&gt;
+&lt;/form&gt;</pre>
+<p><code>required</code> = field khaali nahi chhod sakte. Browser khud rok dega! Ye built-in validation hai.</p>
+
+<h2>Chapter 10 ke Practice Questions</h2>
+<div class="q">Q1. Radio aur checkbox mein kab use karein?<br>Q2. required attribute kya karta hai?<br>Q3. Ek feedback form banao: naam, email, rating (range slider), comment (textarea), submit button.</div>
+
+<!-- ============ CH 11 ============ -->
+<h1 class="chapter">Chapter 11: Semantic HTML</h1>
+
+<h2>11.1 "Semantic" ka matlab?</h2>
+<p>Semantic = arth/meaning wala. <b>Semantic tags</b> wo tags hain jinche NAAM se hi pata chal jata hai ki andar kya hai. Aur <b>non-semantic</b> (jaise div) se kuch nahi pata chalta.</p>
+<p>Example: <code>&lt;header&gt;</code> dekh kar samajh aaya — ye page ka top part hai. <code>&lt;div&gt;</code> dekh kar? Kuch nahi pata.</p>
+
+<h2>11.2 Main semantic tags</h2>
+<div class="tablebox">
+<table>
+<tr><th>Tag</th><th>Kahan use hota hai</th></tr>
+<tr><td><code>&lt;header&gt;</code></td><td>Page/section ka top — logo, title</td></tr>
+<tr><td><code>&lt;nav&gt;</code></td><td>Navigation links menu (Home, About...)</td></tr>
+<tr><td><code>&lt;main&gt;</code></td><td>Page ka MAIN content (ek hi hona chahiye)</td></tr>
+<tr><td><code>&lt;section&gt;</code></td><td>Ek topic/section ka group</td></tr>
+<tr><td><code>&lt;article&gt;</code></td><td>Independent content — blog post, news</td></tr>
+<tr><td><code>&lt;aside&gt;</code></td><td>Side content — sidebar, ads</td></tr>
+<tr><td><code>&lt;footer&gt;</code></td><td>Page ka neeche — copyright, contact</td></tr>
+<tr><td><code>&lt;figure&gt; + &lt;figcaption&gt;</code></td><td>Photo + uska caption</td></tr>
+</table>
+</div>
+
+<h2>11.3 Website ka standard structure</h2>
+<pre>&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Meri Blog Site&lt;/h1&gt;
+    &lt;nav&gt;
+      &lt;a href="#"&gt;Home&lt;/a&gt; |
+      &lt;a href="#"&gt;About&lt;/a&gt; |
+      &lt;a href="#"&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;article&gt;
+      &lt;h2&gt;Aaj ka Post&lt;/h2&gt;
+      &lt;p&gt;Post ka content...&lt;/p&gt;
+    &lt;/article&gt;
+    &lt;aside&gt;Yahan ads ya related links&lt;/aside&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;© 2026 Meri Site. Sabhi adhikaar surakshit.&lt;/footer&gt;
+&lt;/body&gt;</pre>
+
+<h2>11.4 Kyon zaroori hai?</h2>
+<ul>
+<li><b>Google</b> samajh pata hai ki kahan main content hai → SEO better → site upar dikhti hai search mein</li>
+<li><b>Screen readers</b> (andhe logon ke liye) sahi se padh paate hain</li>
+<li><b>Aapko hi</b> baad mein code padhne mein maza aayega 😄</li>
+</ul>
+<div class="tip"><b>Aadat daalo:</b> div se pehle socho — kya iske liye koi semantic tag hai? Header/footer/nav/main/article mil jaye to wo use karo. div sirf tab jab kuch specific na ho.</div>
+
+<h2>Chapter 11 ke Practice Questions</h2>
+<div class="q">Q1. nav aur footer ka kaam likho.<br>Q2. Blog post kis tag mein rakhna chahiye?<br>Q3. Semantic tags ke 2 fayde batao.</div>
+
+<!-- ============ CH 12 ============ -->
+<h1 class="chapter">Chapter 12: Div, Span aur Attributes</h1>
+
+<h2>12.1 &lt;div&gt; — universal dabba (box)</h2>
+<p>div = division. Jab bhi kuch cheezon ko EK GROUP mein bandhna ho, div use karo. Ye full-width box banata hai (poori line leta hai):</p>
+<pre>&lt;div&gt;
+  &lt;h2&gt;Product 1&lt;/h2&gt;
+  &lt;p&gt₹999&lt;/p&gt;
+  &lt;button&gt;Kharido&lt;/button&gt;
+&lt;/div&gt;</pre>
+
+<h2>12.2 &lt;span&gt; — chhota inline dabba</h2>
+<p>span bhi group karta hai, lekin LINE ke BEECH mein (inline). Text ka ek hissa pakadne ke liye:</p>
+<pre>&lt;p&gt;Mera price &lt;span&gt;₹500&lt;/span&gt; se kam hai!&lt;/p&gt;</pre>
+<div class="tip"><b>Farak:</b> div = bada box (block, nayi line), span = text ke andar chhota wrapper (inline). CSS seekhne par in dono ko color/design karoge — tab asli maza aayega.</div>
+
+<h2>12.3 Universal attributes — har tag lag sakta hai</h2>
+<div class="tablebox">
+<table>
+<tr><th>Attribute</th><th>Kaam</th><th>Example</th></tr>
+<tr><td><code>id</code></td><td>Unique naam — page mein EK hi baar</td><td><code>&lt;div id="header-box"&gt;</code></td></tr>
+<tr><td><code>class</code></td><td>Group naam — kitne bhi tags same class le sakte hain</td><td><code>&lt;p class="red-text"&gt;</code></td></tr>
+<tr><td><code>title</code></td><td>Hover karne par tooltip dikhta hai</td><td><code>&lt;p title="aur jaankari"&gt;</code></td></tr>
+<tr><td><code>hidden</code></td><td>Element chhupa do</td><td><code>&lt;p hidden&gt;secret&lt;/p&gt;</code></td></tr>
+</table>
+</div>
+
+<h2>12.4 id vs class — kab kya?</h2>
+<ul>
+<li><b>id</b> = Aadhaar card number — har page par unique. Bookmark links (<code>#myid</code>) isi se jump karte hain.</li>
+<li><b>class</b> = "student" label — jitne chahe utne students. CSS mein bahut kaam aata hai.</li>
+</ul>
+
+<h2>12.5 data- attributes</h2>
+<p>Apni custom jaankari store karne ke liye <code>data-</code> lagao (JavaScript baad mein ise padhta hai):</p>
+<pre>&lt;div data-product-id="101" data-price="999"&gt;Phone Case&lt;/div&gt;</pre>
+
+<h2>Chapter 12 ke Practice Questions</h2>
+<div class="q">Q1. div aur span mein main farak?<br>Q2. Ek page par id="x" do baar likh sakte hain?<br>Q3. 3 products ko div mein wrap karo, har ek ko class="product" do.</div>
+
+<!-- ============ CH 13 ============ -->
+<h1 class="chapter">Chapter 13: Miscellaneous Tags — Audio, Video, Maze!</h1>
+
+<h2>13.1 Audio aur Video</h2>
+<pre>&lt;audio controls src="gana.mp3"&gt;&lt;/audio&gt;
+
+&lt;video controls width="400" poster="preview.jpg"&gt;
+  &lt;source src="movie.mp4" type="video/mp4"&gt;
+  Aapka browser video support nahi karta.
+&lt;/video&gt;</pre>
+<p><code>controls</code> lagane se play/pause/volume buttons apne aap aa jaate hain. Autoplay chahiye to <code>autoplay muted loop</code> add karo (muted ke bina browsers autoplay block karte hain).</p>
+
+<h2>13.2 YouTube video embed</h2>
+<pre>&lt;iframe width="560" height="315"
+  src="https://www.youtube.com/embed/VIDEO_ID"
+  frameborder="0" allowfullscreen&gt;
+&lt;/iframe&gt;</pre>
+<p>YouTube par kisi video ka <b>Share → Embed</b> click karo, ye code copy mil jayega. Apni site par video! 🎬</p>
+
+<h2>13.3 Details/Summary — accordion (click karke khulta hai)</h2>
+<pre>&lt;details&gt;
+  &lt;summary&gt;Click karo answer dekho 🎁&lt;/summary&gt;
+  &lt;p&gt;HTML ka full form: HyperText Markup Language&lt;/p&gt;
+&lt;/details&gt;</pre>
+<p>FAQ pages ke liye perfect — bina JavaScript ke clickable expand/collapse!</p>
+
+<h2>13.4 Blockquote aur Quote</h2>
+<pre>&lt;blockquote cite="https://example.com"&gt;
+  &lt;p&gt;"Simplicity is the ultimate sophistication."&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mahatma Gandhi ne kaha: &lt;q&gt;Be the change&lt;/q&gt;&lt;/p&gt;</pre>
+<p>blockquote = lamba uddharan (indent hota hai), q = chhota inline quote (auto "quotation marks" lagta hai).</p>
+
+<h2>13.5 Meta tags (head ke andar)</h2>
+<pre>&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;          ← Hindi/emojis sahi dikhenge
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;  ← mobile-friendly
+  &lt;meta name="description" content="Ye meri practice site hai"&gt;  ← Google mein description
+&lt;/head&gt;</pre>
+<div class="warn"><b>charset aur viewport</b> — ye do meta tags HAR page mein daalne ki aadat daalo. Bhulne par emojis/totke tute hue dikhenge ya mobile par chhota zoom-out page milega.</div>
+
+<h2>13.6 Emoji aur Special Characters</h2>
+<p>Direct emoji type karo: 🚀 ❤️ 🇮🇳 (UTF-8 ke saath). Ya HTML entities use karo:</p>
+<div class="tablebox">
+<table>
+<tr><th>Entity</th><th>Kya dikhta hai</th><th>Kab chahiye</th></tr>
+<tr><td><code>&amp;amp;</code></td><td>&amp;</td><td>ampersand dikhana ho</td></tr>
+<tr><td><code>&amp;lt;</code> / <code>&amp;gt;</code></td><td>&lt; / &gt;</td><td>angle brackets dikhana ho</td></tr>
+<tr><td><code>&amp;nbsp;</code></td><td>(space)</td><td>forced space</td></tr>
+<tr><td><code>&amp;copy;</code></td><td>©</td><td>copyright</td></tr>
+<tr><td><code>&amp;rsquo;</code></td><td>'</td><td>smart quote</td></tr>
+</table>
+</div>
+<p>Isliye humne poori kitaab mein code dikhane ke liye <code>&amp;lt;</code> use kiya — warna browser use TAG samajh leta!</p>
+
+<h2>13.7 Other handy tags</h2>
+<ul>
+<li><code>&lt;progress value="70" max="100"&gt;</code> — loading bar</li>
+<li><code>&lt;meter value="0.7"&gt;</code> — gauge (battery jaisa)</li>
+<li><code>&lt;time datetime="2026-01-26"&gt;26 Jan 2026&lt;/time&gt;</code> — machine-readable date</li>
+<li><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code> — hover par full form</li>
+<li><code>&lt;code&gt;, &lt;kbd&gt;</code> — keyboard key dikhane ke liye (Ctrl, Enter)</li>
+</ul>
+
+<h2>Chapter 13 ke Practice Questions</h2>
+<div class="q">Q1. Video mein play buttons kaise aayenge?<br>Q2. &amp;lt; likhne par screen par kya dikhega?<br>Q3. Ek FAQ page banao 3 details/summary ke saath.</div>
+
+<!-- ============ CH 14 ============ -->
+<h1 class="chapter">Chapter 14: Mini Project — Apni Pehli Website!</h1>
+
+<h2>14.1 Project: "Mera Parichay" (My Profile Page)</h2>
+<p>Ab tak jo seekha, sab jodkar ek complete page banate hain. Isme hai: headings, paragraph, formatting, list, image, table, link, form, semantic structure. Poora code:</p>
+
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="hi"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Mera Parichay&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;header&gt;
+    &lt;h1&gt;👋 Hi, main Rahul hoon!&lt;/h1&gt;
+    &lt;nav&gt;
+      &lt;a href="#about"&gt;Mere baare mein&lt;/a&gt; |
+      &lt;a href="#skills"&gt;Skills&lt;/a&gt; |
+      &lt;a href="#contact"&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;hr&gt;
+
+  &lt;main&gt;
+    &lt;section id="about"&gt;
+      &lt;h2&gt;Mere Baare Mein&lt;/h2&gt;
+      &lt;img src="photo.jpg" alt="Rahul ki photo" width="150"&gt;
+      &lt;p&gt;Main &lt;b&gt;Jaipur&lt;/b&gt; se hoon aur &lt;i&gt;web development&lt;/i&gt; seekh raha hoon.
+      Mera sapna hai ek &lt;mark&gt;professional developer&lt;/mark&gt; banna.&lt;/p&gt;
+      &lt;p&gt;Favourite subjects:&lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;Computer&lt;/li&gt;
+        &lt;li&gt;Maths&lt;/li&gt;
+        &lt;li&gt;Physics&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;
+
+    &lt;section id="skills"&gt;
+      &lt;h2&gt;Meri Skills&lt;/h2&gt;
+      &lt;table border="1"&gt;
+        &lt;tr&gt;&lt;th&gt;Skill&lt;/th&gt;&lt;th&gt;Level&lt;/th&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Beginner ⭐⭐&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;Typing&lt;/td&gt;&lt;td&gt;Fast ⭐⭐⭐⭐&lt;/td&gt;&lt;/tr&gt;
+      &lt;/table&gt;
+    &lt;/section&gt;
+
+    &lt;section id="contact"&gt;
+      &lt;h2&gt;Contact Karo 📬&lt;/h2&gt;
+      &lt;form&gt;
+        &lt;p&gt;&lt;label&gt;Naam: &lt;input type="text" required&gt;&lt;/label&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;label&gt;Email: &lt;input type="email" required&gt;&lt;/label&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;label&gt;Message:&lt;br&gt;
+          &lt;textarea rows="3" cols="30"&gt;&lt;/textarea&gt;&lt;/label&gt;&lt;/p&gt;
+        &lt;button type="submit"&gt;Bhejo ✅&lt;/button&gt;
+      &lt;/form&gt;
+      &lt;p&gt;Ya seedha &lt;a href="mailto:rahul@example.com"&gt;email karo&lt;/a&gt;.&lt;/p&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;hr&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&lt;small&gt;© 2026 Rahul | Made with ❤️ and HTML&lt;/small&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a href="#"&gt;⬆ Top par jao&lt;/a&gt;&lt;/p&gt;
+  &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+<h2>14.2 Isme kya-kya use hua?</h2>
+<div class="tablebox">
+<table>
+<tr><th>Feature</th><th>Chapter</th></tr>
+<tr><td>Structure (DOCTYPE, head, body, meta)</td><td>2, 3, 13</td></tr>
+<tr><td>Headings, paragraphs, hr</td><td>4</td></tr>
+<tr><td>b, i, mark, small</td><td>5</td></tr>
+<tr><td>ul lists</td><td>6</td></tr>
+<tr><td>Links: internal (#about), mailto, top-jump</td><td>7</td></tr>
+<tr><td>Image with alt</td><td>8</td></tr>
+<tr><td>Table with th/td</td><td>9</td></tr>
+<tr><td>Form: inputs, textarea, button, required</td><td>10</td></tr>
+<tr><td>Semantic: header, nav, main, section, footer</td><td>11</td></tr>
+</table>
+</div>
+
+<h2>14.3 Aage badhao (Challenge Tasks)</h2>
+<ol>
+<li>Apni asli photo lagao (photo.jpg ki jagah apni file ka naam)</li>
+<li>Ek or section add karo: "Meri Hobby" with nested list</li>
+<li>Education ka table banao with colspan (degree row merge karo)</li>
+<li>Ek YouTube video embed karo "Pasandeeda Video" section mein</li>
+<li>Doosra page banao "gallery.html" aur nav mein link lagao</li>
+</ol>
+<div class="tip">Jab ye project bina dekhe khud se ban jaye — samajh lo HTML aapki ungliyon mein hai! 👍</div>
+
+<!-- ============ CH 15 ============ -->
+<h1 class="chapter">Chapter 15: Practice Questions + Answers</h1>
+
+<h2>15.1 Quick Revision — Important Tags Ki Suchi</h2>
+<div class="tablebox">
+<table>
+<tr><th>Tag</th><th>Kaam</th></tr>
+<tr><td>h1-h6</td><td>Headings</td></tr>
+<tr><td>p / br / hr</td><td>Paragraph / line break / rekha</td></tr>
+<tr><td>b, i, strong, em, mark, del, sup, sub</td><td>Text formatting</td></tr>
+<tr><td>ul, ol, li, dl, dt, dd</td><td>Lists</td></tr>
+<tr><td>a (href, target)</td><td>Link</td></tr>
+<tr><td>img (src, alt)</td><td>Photo</td></tr>
+<tr><td>table, tr, th, td (colspan, rowspan)</td><td>Table</td></tr>
+<tr><td>form, input, label, select, option, textarea, button</td><td>Forms</td></tr>
+<tr><td>header, nav, main, section, article, aside, footer</td><td>Semantic layout</td></tr>
+<tr><td>div, span (id, class)</td><td>Containers</td></tr>
+<tr><td>audio, video, iframe, details, summary, blockquote</td><td>Misc</td></tr>
+</table>
+</div>
+
+<h2>15.2 Test Apna Aap — 15 Sawal</h2>
+<div class="q">
+<b>Q1.</b> Self-closing tags ke 2 example likho.<br>
+<b>Q2.</b> title tag kahan likhte hain aur uska kaam?<br>
+<b>Q3.</b> &lt;img&gt; mein alt kyun zaroori?<br>
+<b>Q4.</b> Radio buttons ko group kaun banata hai?<br>
+<b>Q5.</b> Naye tab mein link kaise kholein?<br>
+<b>Q6.</b> ol ka item numbering kaise badlein (A, B, C)? <i>(Hint: type attribute)</i><br>
+<b>Q7.</b> Comment ka syntax?<br>
+<b>Q8.</b> id aur class mein farak?<br>
+<b>Q9.</b> Table header cell ka tag?<br>
+<b>Q10.</b> Form field khaali chhodne se rokne ka attribute?<br>
+<b>Q11.</b> &lt;main&gt; kitne ho sakte hain ek page mein?<br>
+<b>Q12.</b> YouTube video dalne ka tag?<br>
+<b>Q13.</b> H₂O kaise likhein HTML mein?<br>
+<b>Q14.</b> File ko browser mein kholne ke 2 tarike?<br>
+<b>Q15.</b> View source kaise dekhein?
+</div>
+
+<h2>15.3 Answers ✅</h2>
+<div class="result">
+<b>A1.</b> &lt;br&gt;, &lt;hr&gt;, &lt;img&gt;, &lt;input&gt; (koi bhi 2)<br>
+<b>A2.</b> &lt;head&gt; ke andar; browser tab ka naam set karta hai<br>
+<b>A3.</b> Image load na ho to text dikhta hai + screen readers padhte hain (accessibility)<br>
+<b>A4.</b> Same <code>name</code> attribute<br>
+<b>A5.</b> <code>target="_blank"</code><br>
+<b>A6.</b> <code>&lt;ol type="A"&gt;</code> (1,a,A,i,I options)<br>
+<b>A7.</b> <code>&lt;!-- comment --&gt;</code><br>
+<b>A8.</b> id unique (ek baar), class repeatable (group)<br>
+<b>A9.</b> <code>&lt;th&gt;</code><br>
+<b>A10.</b> <code>required</code><br>
+<b>A11.</b> Sirf ek<br>
+<b>A12.</b> <code>&lt;iframe&gt;</code> (embed code)<br>
+<b>A13.</b> H<code>&lt;sub&gt;</code>2<code>&lt;/sub&gt;</code>O<br>
+<b>A14.</b> Double-click karo, ya browser mein drag-drop / Ctrl+O se kholo<br>
+<b>A15.</b> Right-click → View Page Source, ya Ctrl+U
+</div>
+
+<!-- ============ CH 16 ============ -->
+<h1 class="chapter">Chapter 16: Aage Kya Seekhein? (Roadmap)</h1>
+
+<h2>16.1 Ab aap kahan ho?</h2>
+<p>Badhai ho! 🎉 Aapne HTML ka solid foundation bana liya hai. Ab aap kisi bhi website ka code padh kar samajh sakte ho. Lekin asli maza tab aayega jab design ayega...</p>
+
+<h2>16.2 Learning Path (step-by-step)</h2>
+<div class="tablebox">
+<table>
+<tr><th>Step</th><th>Kya seekhein</th><th>Kyon</th><th>Time</th></tr>
+<tr><td>1 ✅</td><td>HTML (ye kitaab)</td><td>Structure</td><td>Done!</td></tr>
+<tr><td>2</td><td><b>CSS</b></td><td>Colors, layout, animation — website sundar banao</td><td>2-3 hafte</td></tr>
+<tr><td>3</td><td><b>Advanced HTML/CSS</b></td><td>Flexbox, Grid, responsive design (mobile-friendly)</td><td>2 hafte</td></tr>
+<tr><td>4</td><td><b>JavaScript</b></td><td>Buttons ko jaan do — interactivity, logic</td><td>1-2 mahine</td></tr>
+<tr><td>5</td><td><b>Git + Hosting</b></td><td>Apni site internet par live karo (GitHub Pages — free!)</td><td>1 hafta</td></tr>
+<tr><td>6</td><td>Framework (React etc.)</td><td>Professional jobs level apps</td><td>baad mein</td></tr>
+</table>
+</div>
+
+<h2>16.3 Practice ke liye best resources</h2>
+<ul>
+<li><b>MDN Web Docs</b> (developer.mozilla.org) — HTML ka official bible, free</li>
+<li><b>w3schools.com</b> — try-it-yourself editor ke saath</li>
+<li><b>freeCodeCamp</b> — interactive lessons + certificates, bilkul free</li>
+<li><b>CodePen.io</b> — browser mein hi HTML/CSS/JS khelo, dusron ka code dekho</li>
+</ul>
+
+<h2>16.4 5 Pro Tips</h2>
+<ol>
+<li><b>Roz 30 min type karke practice karo</b> — dekhne se 10x zyada seekh aata hai</li>
+<li><b>Famous sites ka source code kholo</b> (Ctrl+U) aur guess karo kaunsa tag kya kar raha</li>
+<li><b>Projects banao</b> — recipe site, bio page, quiz — projects hi asli teacher hain</li>
+<li><b>Galtiyan gale lagao</b> — error dekh kar fix karna hi coding hai</li>
+<li><b>Dusron ko sikhao</b> — jo sikhaya wo 90% yaad rehta hai</li>
+</ol>
+
+<div class="tip" style="font-size:13pt; text-align:center;">
+<b>🌟 Yaad rakho:</b> Har expert kabhi beginner tha. Aaj aapne pehla kadam uthaya — bas chalte raho!<br>
+All the best! 💪 — HTML SeekHo team
+</div>
+
+<p class="center small" style="margin-top:40px;">~ समाप्त ~<br>Ye ebook seekhne ke liye hai, baanto bhi! Share karne mein koi copyright nahi.</p>
+
+</body>
+</html>
